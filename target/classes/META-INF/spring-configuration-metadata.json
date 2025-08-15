@@ -1,0 +1,54 @@
+{
+  "groups": [
+    {
+      "name": "mybatis-plus.auto-fill",
+      "type": "com.lzh.db.properties.MybatisPlusAutoFillProperties",
+      "sourceType": "com.lzh.db.properties.MybatisPlusAutoFillProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "mybatis-plus.auto-fill.create-time-field",
+      "type": "java.lang.String",
+      "sourceType": "com.lzh.db.properties.MybatisPlusAutoFillProperties",
+      "defaultValue": "createTime"
+    },
+    {
+      "name": "mybatis-plus.auto-fill.create-uid-field",
+      "type": "java.lang.String",
+      "sourceType": "com.lzh.db.properties.MybatisPlusAutoFillProperties",
+      "defaultValue": "createUid"
+    },
+    {
+      "name": "mybatis-plus.auto-fill.enable-insert-fill",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.lzh.db.properties.MybatisPlusAutoFillProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "mybatis-plus.auto-fill.enable-update-fill",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.lzh.db.properties.MybatisPlusAutoFillProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "mybatis-plus.auto-fill.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.lzh.db.properties.MybatisPlusAutoFillProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "mybatis-plus.auto-fill.update-time-field",
+      "type": "java.lang.String",
+      "sourceType": "com.lzh.db.properties.MybatisPlusAutoFillProperties",
+      "defaultValue": "updateTime"
+    },
+    {
+      "name": "mybatis-plus.auto-fill.update-uid-field",
+      "type": "java.lang.String",
+      "sourceType": "com.lzh.db.properties.MybatisPlusAutoFillProperties",
+      "defaultValue": "updateUid"
+    }
+  ],
+  "hints": []
+}
